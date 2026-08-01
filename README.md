@@ -1,6 +1,6 @@
-# Hey there, I’m Edo.
+# Hey there, I’m Edo
 
-I’m a biologist who likes turning messy data (any klind of data) into questions, plots, and occasionally websites. Most of my research is about how microbes grow, change, and behave under controlled conditions. Somewhere along the way, I became equally interested in how scientific results are communicated. My take is a correct plot is useful, but a plot that makes someone stop and ask a better question is much better. Outside the lab, you would find me hiking, birding, swimming, drawing and cafe hopping.
+You would not read it anayway, in case you do, I’m a biologist who likes turning messy data (any klind of data) into questions, plots, and occasionally websites. Most of my research is about how microbes grow, change, and behave under controlled conditions. Somewhere along the way, I became equally interested in how scientific results are communicated. My take is a correct plot is useful, but a plot that makes someone stop and ask a better question is much better. Outside the lab, you would find me hiking, birding, swimming, drawing and cafe hopping.
 
 ## Some things I’ve made that I found interetsing
 
