@@ -4,17 +4,17 @@ You would not read it anyway, in case you do, I’m a biologist who likes turnin
 
 ## Some things I’ve made that I found interetsing
 
+### [Bird Migration](https://danilyanedo7.github.io/bird_migration/)
+
+Three gulls left the same stretch of coast but followed surprisingly different journeys to West Africa, shaped by timing, stopovers, distance, and wind.
+
+### [Kampar Peninsula Biodiversity](https://www.inaturalist.org/projects/kampar-peninsula-biodiversity)
+
+A visual exploration of biodiversity records from Sumatra’s Kampar Peninsula, asking what thousands of observations can reveal about the animals, plants, habitats, and uneven ways we see a forest.
+
 ### [A Year in 22,197 Plays](https://danilyanedo7.github.io/spotify_redesign/)
 
 One year of Spotify listening, reconstructed as a personal history of routines, deadlines, moving countries, and repeatedly playing the same song.
-
-### [One Soup, Many Islands](https://danilyanedo7.github.io/soto-one-soup-many-islands/)
-
-An interactive journey through Indonesian soto (soup) and how geography, ingredients, and local taste turn one family of soup into many regional dishes.
-
-### [Energy, Weather, and Demand](https://danilyanedo7.github.io/kaggle-energy/)
-
-An exploration of when electricity demand rises, what predicts it, and where the obvious explanations stop working.
 
 ## What I work with
 
