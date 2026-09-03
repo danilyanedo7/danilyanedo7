@@ -8,7 +8,7 @@ You would not read it anyway, in case you do, I’m a biologist who likes turnin
 
 Three gulls left the same stretch of coast but followed surprisingly different journeys to West Africa, shaped by timing, stopovers, distance, and wind.
 
-### [Kampar Peninsula Biodiversity](https://www.inaturalist.org/projects/kampar-peninsula-biodiversity)
+### [Kampar Peninsula Biodiversity](https://danilyanedo7.github.io/kampar-peninsula-inaturalist/)
 
 A visual exploration of biodiversity records from Sumatra’s Kampar Peninsula, asking what thousands of observations can reveal about the animals, plants, habitats, and uneven ways we see a forest.
 
