@@ -16,12 +16,6 @@ A visual exploration of biodiversity records from Sumatra’s Kampar Peninsula, 
 
 One year of Spotify listening, reconstructed as a personal history of routines, deadlines, moving countries, and repeatedly playing the same song.
 
-## What I work with
-
-R, Python, Quarto, ggplot2, JavaScript, D3, Shiny, Jupyter, QGIS, and an unreasonable number of CSV files.
-
-My older list also contained Apollo, Artemis, Athena, Hades, Zeus, and Ditto. Some are software, some are Greek gods, and one is a Pokémon. Spotting which is which probably tells me more about you than another GitHub badge would.
-
 ## Elsewhere
 
 You can find more of my work at [edodanilyan.com](https://edodanilyan.com/), follow me on [X](https://twitter.com/edo_danilyan), or connect with me on [LinkedIn](https://www.linkedin.com/in/edo-danilyan-6a418b182).
